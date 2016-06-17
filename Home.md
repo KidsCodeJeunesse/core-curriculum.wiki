@@ -6,7 +6,7 @@ This wiki is a collection of all our teaching resources. This will help KCJ unit
 Pages can be as simple as a collection of links, or they can be an extensive list of lesson plans, code, presentations, and teaching strategies.
 
 #Help!
-Not sure what you're doing with this github.com wiki page? Have a look at [this page for help](wiki_help).
+Not sure what you're doing with this github.com wiki page? Have a look at [this video](https://youtu.be/MxkmVmgKxao).
 
 #Topics
 * [HTML and CSS](html_and_css)
