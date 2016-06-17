@@ -17,3 +17,6 @@ Not sure what you're doing with this github.com wiki page? Have a look at [this 
 
 #Participate
 All KCJ teachers and volunteers are encouraged to make their own personal wiki pages [here](list_of_teacher_pages).
+
+#Why Github?
+KCJ needed a wiki. There are many solutions out there, but some of us were already familiar with github. Also, github is the largest community of coders in the world, so it seems appropriate to our mission.
