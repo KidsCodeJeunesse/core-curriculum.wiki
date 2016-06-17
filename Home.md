@@ -1,7 +1,5 @@
 ###Welcome to the [Kids Code Jeunesse](http://www.kidscodejeunesse.org/) core-curriculum wiki!
 
-[yep! testzor page](testzor)
-
 #Purpose
 This wiki is a collection of all our teaching resources. This will help KCJ unite everything into packages so we can offer consistent learning experiences.
 
