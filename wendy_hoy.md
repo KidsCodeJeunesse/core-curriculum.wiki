@@ -19,8 +19,9 @@ Here are the lesson plans, slides, and projects I've created for the programs I'
 * [Lesson Plans](https://docs.google.com/document/d/1sjaUCu10GbrGOo9pHMzCvvgxWl6sIT9eD5Hmf3cLq6I/edit)
 * [Scratch Projects](https://scratch.mit.edu/studios/2021069/)
 
-90-Minute Teacher Training:
-* [Presentation Outline](https://docs.google.com/document/d/1rgxJjLKLYgN-oeYySZdMysKho-Np2kjUpMEOnSa6BWU/edit)
+60 to 90-Minute Teacher Training:
+* [Presentation Outline](https://docs.google.com/document/d/1zPrgO2jP-xHl8nODcUgvfjY0-kFP7A6k76KCO8Bm6SM/edit)
+* [Presentation Slides](https://docs.google.com/presentation/d/1pMQirI0uz9xsWsWQWgYsbXIAjMsVxaXuyDH2-IzmoZo/edit#slide=id.p)
 
 #Scratch Jr.
 
