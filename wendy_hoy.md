@@ -11,7 +11,7 @@ Here are the lesson plans, slides, and projects I've created for the programs I'
 
 3-Hour Teacher Training:
 * [Lesson Plans](https://docs.google.com/document/d/1f4QC2tOZN1uPX7rwBzefers-6ZiW-T6f4WMq1QQC_Q8/edit)
-* [Session 1 Presentation][(https://docs.google.com/presentation/d/1LdMfJ3B4PYzjcfCF9xAt07RLi9TmWViSWY5gOFXj2nM/edit#slide=id.p)
+* [Session 1 Presentation](https://docs.google.com/presentation/d/1LdMfJ3B4PYzjcfCF9xAt07RLi9TmWViSWY5gOFXj2nM/edit#slide=id.p)
 
 #Scratch
 
