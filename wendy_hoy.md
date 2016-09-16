@@ -26,3 +26,4 @@ Here are the lesson plans, slides, and projects I've created for the programs I'
 
 60-Minute Teacher Training:
 * [Presentation Outline](https://docs.google.com/document/d/187RRyY7-s_lm3AcsjCPIRhxWmnmApNUb512KrCiP2lQ/edit)
+* [Presentation Slides](https://docs.google.com/presentation/d/1m8q5YVS0rFrNv8rVeIJW-0GFtXvVjTMznkSWjcHdB7o/edit#slide=id.p)
