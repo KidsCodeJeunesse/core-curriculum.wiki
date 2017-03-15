@@ -1,4 +1,4 @@
-Here are the lesson plans, slides, and projects I've created for the programs I've taught so far.
+In-classroom lesson plans
 
 #HTML
 
