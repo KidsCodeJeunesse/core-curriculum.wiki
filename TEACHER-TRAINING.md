@@ -9,8 +9,8 @@ Computer Programming:
 * [Presentation - French](https://docs.google.com/presentation/d/1LsNHtZMjBblQjj3LqokUZcg0BiksEDO8vl7ldWN0wvc/edit?usp=sharing)
 
 Internet/Web:
-*[Presentation - English](https://docs.google.com/presentation/d/1vNnE5uBReawU7S7EJDfgWUlsdPjMx8RQH5TeqaL2NXo/edit?usp=sharing)
-*Presentation - French](https://docs.google.com/presentation/d/1OnfTaqgD4smSbjr0S5w5XRDrhZDuj3bLuPLK4MNkhFg/edit?usp=sharing)
+* [Presentation - English](https://docs.google.com/presentation/d/1vNnE5uBReawU7S7EJDfgWUlsdPjMx8RQH5TeqaL2NXo/edit?usp=sharing)
+* [Presentation - French](https://docs.google.com/presentation/d/1OnfTaqgD4smSbjr0S5w5XRDrhZDuj3bLuPLK4MNkhFg/edit?usp=sharing)
 
 #Subject specific
 HTML 3-Hour Teacher Training:
