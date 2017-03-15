@@ -15,4 +15,4 @@ In-classroom lesson plans
 * [Lesson Plan](https://docs.google.com/document/d/1_13IpWWx9pa86W-dZrADao6USzGrscl-aehGdGk1nWY/edit?usp=sharing)
 * [Introduction to Code](https://docs.google.com/presentation/d/1dmiougHX6_jE9LaL5kM3OsoitXfU2Y931lhFL1z4ErM/edit?usp=sharing)
 * [Scratch Projects](https://scratch.mit.edu/studios/2021069/)
-* 
+* [Video 1](https://drive.google.com/open?id=0By0Y-Snpj8hedDMzcTVadHdDV0E) 
