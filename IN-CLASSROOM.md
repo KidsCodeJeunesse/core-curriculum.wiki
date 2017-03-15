@@ -8,6 +8,7 @@ In-classroom lesson plans
 * [Lesson 3 Slides: Review Elements and Tags](https://docs.google.com/presentation/d/16odg7SnSPLbHBwv0-M43lK3Ke1yFOm-0kwvsQJmYEtg/edit#slide=id.p)
 * [Lesson 3 Slides: Attributes](https://docs.google.com/presentation/d/1TO4-f97H5tQn0rr5HapA8YxQt2gh4zsntaBL0EPZt-Y/edit#slide=id.p)
 * [Lesson 6 Slides: CSS Inline Styles](https://docs.google.com/presentation/d/1I9wf4QpQl3chvBPTXbI4tILgVWww-Xx0fa2iXeVPJSE/edit#slide=id.p)
+* [Cheat Sheet](https://drive.google.com/file/d/0B9nBzASul8vuLWJxX2NfV1RHekU/view?usp=sharing)
 
 #Scratch
 
