@@ -10,6 +10,9 @@ SCRATCH
 * [Slides - English](https://docs.google.com/presentation/d/1ed_SjEFYm5SkQuHOuHmGMIXxC5c6COPToMcM44edotw/edit?usp=sharing)
 * [Lesson plan - English](https://docs.google.com/document/d/1M4eFygLVZcoIIPP_jtNxHdaElqrf41DwCoT0ioqcW1c/edit?usp=sharing)
 
+SCRATCH JR
+*[Lesson plan - English](https://docs.google.com/document/d/1VmFgNqifrVcwFM1xQBiw0Bryl4FBe6nQYCp998YdxUw/edit?usp=sharing)
+
 3-part Workshops
 Scratch & Games 
 * [Intro Slides](https://docs.google.com/presentation/d/1QwWfwQQgzHZxBzHVqPEMhShKkBT4l-VvuAIxodrlw7E/edit?usp=sharing)
@@ -21,7 +24,6 @@ Scratch JR
 * [Coding with Teddy](https://docs.google.com/document/d/1bnY70U1kWsOIbgI6DMoLpPeyDt3MW_rXaBoUzEs2Dk4/edit?usp=sharing)
 * [Cooking with Scratch JR](https://docs.google.com/document/d/1H1icGFS6DSrfEORFUA4podTVzokJEr5OYkUV-dqBZ1g/edit?usp=sharing)
 * [Games with Scratch JR](https://docs.google.com/document/d/1KgjlidupuusechybTrsunSpKgaRXZZz_vbD6T9HVSCU/edit?usp=sharing)
-
 
 
 
