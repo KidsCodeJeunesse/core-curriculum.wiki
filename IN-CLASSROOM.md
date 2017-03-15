@@ -44,13 +44,31 @@ English
 * [Introduction to Code](https://docs.google.com/presentation/d/1dmiougHX6_jE9LaL5kM3OsoitXfU2Y931lhFL1z4ErM/edit?usp=sharing)
 * [Lesson Plan](https://docs.google.com/document/d/1_13IpWWx9pa86W-dZrADao6USzGrscl-aehGdGk1nWY/edit?usp=sharing)
 * [Scratch Projects](https://scratch.mit.edu/studios/2021069/)
-* [Video 1 - ENG](https://drive.google.com/open?id=0By0Y-Snpj8hedDMzcTVadHdDV0E)
-* [Video 2 - ENG](https://drive.google.com/open?id=0By0Y-Snpj8heM05FdEVCMktkaU0)
-* [Video 3 - ENG](https://drive.google.com/open?id=0By0Y-Snpj8heaGgySzdZTkJibFk)
-* [Video 4 - ENG](https://drive.google.com/open?id=0By0Y-Snpj8hedWc4RDduSHlqRGs)
-* [Video 5 - ENG](https://drive.google.com/open?id=0By0Y-Snpj8heWmM1SFNfcklpa0E)
-* [Video 6 - ENG](https://drive.google.com/open?id=0By0Y-Snpj8heZTRPbDh2alhlOUk)
-* [Video 7 - ENG](https://drive.google.com/open?id=0By0Y-Snpj8heQ0EwbTlhbXRQLUU)
-* [Video 8 - ENG](https://drive.google.com/open?id=0By0Y-Snpj8hedUF2bVhkTGpGa1U)
+
+Videos
+* [Lesson 1](https://drive.google.com/open?id=0By0Y-Snpj8hedDMzcTVadHdDV0E)
+* [Lesson 2](https://drive.google.com/open?id=0By0Y-Snpj8heM05FdEVCMktkaU0)
+* [Lesson 3](https://drive.google.com/open?id=0By0Y-Snpj8heaGgySzdZTkJibFk)
+* [Lesson 4](https://drive.google.com/open?id=0By0Y-Snpj8hedWc4RDduSHlqRGs)
+* [Lesson 5](https://drive.google.com/open?id=0By0Y-Snpj8heWmM1SFNfcklpa0E)
+* [Lesson 6](https://drive.google.com/open?id=0By0Y-Snpj8heZTRPbDh2alhlOUk)
+* [Lesson 7](https://drive.google.com/open?id=0By0Y-Snpj8heQ0EwbTlhbXRQLUU)
+* [Lesson 8](https://drive.google.com/open?id=0By0Y-Snpj8hedUF2bVhkTGpGa1U)
  
 French:
+8-Week program:
+[Introduction a la Programation](https://docs.google.com/presentation/d/1q_Qai1NOY2buHeBNEE6XKdlpzUrgF4QYZxhVT8bvQPM/edit?usp=sharing)
+[Lesson Summary](https://drive.google.com/file/d/0B72xtTuHeLQBel9MRzhHdml5RFU/view?usp=sharing)
+
+Videos
+* [Leçon 1](https://drive.google.com/open?id=0B9nBzASul8vuRllkd19YU2tUeDA)
+* [Leçon 2](https://drive.google.com/open?id=0B9nBzASul8vubDJBNGpYU3dSNHM)
+* [Leçon 3](https://drive.google.com/open?id=0B9nBzASul8vubVd4cklZVTRJSzQ)
+* [Leçon 4](https://drive.google.com/open?id=0B9nBzASul8vuQnNLNjFmMng0anc)
+* [Leçon 5](https://drive.google.com/open?id=0B9nBzASul8vuOFc5b1lpOFNIMFU)
+* [Leçon 6](https://drive.google.com/open?id=0B9nBzASul8vucnNoRjhCUXpmaXc)
+* [Leçon 7](https://drive.google.com/open?id=0B9nBzASul8vuTUJFcV9KRE5sVEU)
+* [Leçon 8](https://drive.google.com/open?id=0B9nBzASul8vubnlFbVhESzMxSzg)
+
+
+
