@@ -57,8 +57,8 @@ Videos
  
 French:
 8-Week program:
-[Introduction a la Programation](https://docs.google.com/presentation/d/1q_Qai1NOY2buHeBNEE6XKdlpzUrgF4QYZxhVT8bvQPM/edit?usp=sharing)
-[Lesson Summary](https://drive.google.com/file/d/0B72xtTuHeLQBel9MRzhHdml5RFU/view?usp=sharing)
+* [Introduction a la Programation](https://docs.google.com/presentation/d/1q_Qai1NOY2buHeBNEE6XKdlpzUrgF4QYZxhVT8bvQPM/edit?usp=sharing)
+* [Lesson Summary](https://drive.google.com/file/d/0B72xtTuHeLQBel9MRzhHdml5RFU/view?usp=sharing)
 
 Videos
 * [Leçon 1](https://drive.google.com/open?id=0B9nBzASul8vuRllkd19YU2tUeDA)
@@ -70,5 +70,10 @@ Videos
 * [Leçon 7](https://drive.google.com/open?id=0B9nBzASul8vuTUJFcV9KRE5sVEU)
 * [Leçon 8](https://drive.google.com/open?id=0B9nBzASul8vubnlFbVhESzMxSzg)
 
+#Scratch Jr
+English
+* [Introduction to Code](https://docs.google.com/presentation/d/1dmiougHX6_jE9LaL5kM3OsoitXfU2Y931lhFL1z4ErM/edit?usp=sharing)
+* [8-week Course](https://docs.google.com/document/d/1JW_OMECRivv-buRKWcunFdyjwwsHMa361g3JPfNFwrc/edit?usp=sharing)
 
-
+#Pyonkee (for tablets - Scratch replacement)
+* [8-week Course](https://docs.google.com/document/d/11z9-8osO4vJXFQnuyW7eVZs8HW5iMXAFLwTr3Wfgwz4/edit?usp=sharing)
