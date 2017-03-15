@@ -1,1 +1,0 @@
-I have a number of Python scripts I've written for use in the classroom, but most of them only work in an actual Python interpreter (and not a web app). They're simple and often have self-directed assignments built into them. Tell me if these could be of use to anyone and I'll add them to this page.
