@@ -13,5 +13,6 @@ In-classroom lesson plans
 
 8-Week Program:
 * [Lesson Plans](https://docs.google.com/document/d/1sjaUCu10GbrGOo9pHMzCvvgxWl6sIT9eD5Hmf3cLq6I/edit)
+* [Introduction to Code](https://docs.google.com/presentation/d/1dmiougHX6_jE9LaL5kM3OsoitXfU2Y931lhFL1z4ErM/edit?usp=sharing)
 * [Scratch Projects](https://scratch.mit.edu/studios/2021069/)
-
+* 
