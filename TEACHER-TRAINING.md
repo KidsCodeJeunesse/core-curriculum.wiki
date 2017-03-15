@@ -27,9 +27,6 @@ HTML 3-Hour Teacher Training:
 * [Session 2 Slides](https://docs.google.com/presentation/d/18CLhEhYULEj7TIxocxSPUnaDvGPtu5g8pKal_hsl1jQ/edit#slide=id.p)
 * [Session 3 Slides](https://docs.google.com/presentation/d/1UgBjigSn9NxSGbC_84tMg4n7z5B9RwKp8IXIEZ36tHA/edit#slide=id.p)
 
-Scratch Jr 3-Hour Teacher Training:
-* [Lesson Plan](https://docs.google.com/document/d/1ik9O2rL5GC2ElYX7q3pQlSyERPf07zD_w4GbJ4HR75w/edit?usp=sharing)
-
 Scratch 60 to 90-Minute Teacher Training:
 * [Presentation Outline](https://docs.google.com/document/d/1zPrgO2jP-xHl8nODcUgvfjY0-kFP7A6k76KCO8Bm6SM/edit)
 * [Presentation Slides](https://docs.google.com/presentation/d/1pMQirI0uz9xsWsWQWgYsbXIAjMsVxaXuyDH2-IzmoZo/edit#slide=id.p)
@@ -37,3 +34,6 @@ Scratch 60 to 90-Minute Teacher Training:
 Scratch JR 60-Minute Teacher Training:
 * [Presentation Outline](https://docs.google.com/document/d/187RRyY7-s_lm3AcsjCPIRhxWmnmApNUb512KrCiP2lQ/edit)
 * [Presentation Slides](https://docs.google.com/presentation/d/1m8q5YVS0rFrNv8rVeIJW-0GFtXvVjTMznkSWjcHdB7o/edit#slide=id.p)
+
+Scratch Jr 3-Hour Teacher Training:
+* [Lesson Plan](https://docs.google.com/document/d/1ik9O2rL5GC2ElYX7q3pQlSyERPf07zD_w4GbJ4HR75w/edit?usp=sharing)
