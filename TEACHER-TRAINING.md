@@ -1,14 +1,14 @@
 #Teacher Training modules
 
 Computational Thinking:
-*[Presentation - English](https://docs.google.com/presentation/d/1yE3fVUgZy_wpN7RgNGx_UJvap9aMweqrz6J4MmoFPYc/edit?usp=sharing)
-* [Presentation - French](https://docs.google.com/presentation/d/1ZM0deux7s8Yxp-pxN_h-OiTkLhTIl8gUbDJqPqEt6EA/edit?usp=sharing)
++[Presentation - English](https://docs.google.com/presentation/d/1yE3fVUgZy_wpN7RgNGx_UJvap9aMweqrz6J4MmoFPYc/edit?usp=sharing)
++[Presentation - French](https://docs.google.com/presentation/d/1ZM0deux7s8Yxp-pxN_h-OiTkLhTIl8gUbDJqPqEt6EA/edit?usp=sharing)
 
 Computer Programming:
 *[Presentation - English](https://docs.google.com/presentation/d/1hpU6jjMCnOVcm_xRFakU_8utiUsCxNQPoQA66L8fwaw/edit?usp=sharing)
 *[Presentation - French](https://docs.google.com/presentation/d/1LsNHtZMjBblQjj3LqokUZcg0BiksEDO8vl7ldWN0wvc/edit?usp=sharing)
 
-Internet/Web 
+Internet/Web:
 *[Presentation - English](https://docs.google.com/presentation/d/1vNnE5uBReawU7S7EJDfgWUlsdPjMx8RQH5TeqaL2NXo/edit?usp=sharing)
 *Presentation - French](https://docs.google.com/presentation/d/1OnfTaqgD4smSbjr0S5w5XRDrhZDuj3bLuPLK4MNkhFg/edit?usp=sharing)
 
