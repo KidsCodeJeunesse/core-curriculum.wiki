@@ -22,10 +22,13 @@ Internet/Web:
 #Subject specific
 
 HTML 3-Hour Teacher Training:
-* [Lesson Plans](https://docs.google.com/document/d/1f4QC2tOZN1uPX7rwBzefers-6ZiW-T6f4WMq1QQC_Q8/edit)
+* [Lesson Plan](https://docs.google.com/document/d/1f4QC2tOZN1uPX7rwBzefers-6ZiW-T6f4WMq1QQC_Q8/edit)
 * [Session 1 Slides](https://docs.google.com/presentation/d/1LdMfJ3B4PYzjcfCF9xAt07RLi9TmWViSWY5gOFXj2nM/edit#slide=id.p)
 * [Session 2 Slides](https://docs.google.com/presentation/d/18CLhEhYULEj7TIxocxSPUnaDvGPtu5g8pKal_hsl1jQ/edit#slide=id.p)
 * [Session 3 Slides](https://docs.google.com/presentation/d/1UgBjigSn9NxSGbC_84tMg4n7z5B9RwKp8IXIEZ36tHA/edit#slide=id.p)
+
+Scratch Jr 3-Hour Teacher Training:
+* [Lesson Plan](https://docs.google.com/document/d/1ik9O2rL5GC2ElYX7q3pQlSyERPf07zD_w4GbJ4HR75w/edit?usp=sharing)
 
 Scratch 60 to 90-Minute Teacher Training:
 * [Presentation Outline](https://docs.google.com/document/d/1zPrgO2jP-xHl8nODcUgvfjY0-kFP7A6k76KCO8Bm6SM/edit)
