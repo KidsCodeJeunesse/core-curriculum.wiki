@@ -24,11 +24,11 @@ Scratch & Games
 
 #Teacher Training
 
-Handouts 
+Handouts
 *
 
 Computational Thinking
-*[Training Materials] (https://drive.google.com/drive/folders/0B72xtTuHeLQBWHJQQ1FadFQ4bjQ?usp=sharing)
+*[Presentation - English](https://docs.google.com/presentation/d/1yE3fVUgZy_wpN7RgNGx_UJvap9aMweqrz6J4MmoFPYc/edit?usp=sharing)
 
 Computer Programming
 *
@@ -49,4 +49,3 @@ Scratch 60 to 90-Minute Teacher Training:
 Scratch JR 60-Minute Teacher Training:
 * [Presentation Outline](https://docs.google.com/document/d/187RRyY7-s_lm3AcsjCPIRhxWmnmApNUb512KrCiP2lQ/edit)
 * [Presentation Slides](https://docs.google.com/presentation/d/1m8q5YVS0rFrNv8rVeIJW-0GFtXvVjTMznkSWjcHdB7o/edit#slide=id.p)
-
