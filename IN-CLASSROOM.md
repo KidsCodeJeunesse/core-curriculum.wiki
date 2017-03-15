@@ -5,13 +5,13 @@ In-classroom lesson plans
 English
 8-Week Program:
 * [Course Summary](https://drive.google.com/file/d/0B72xtTuHeLQBTk9nQ2pmbUtTN0k/view?usp=sharing)
-* [Curriculum](ttps://docs.google.com/document/d/1kywaiJM-qfeeI-dH1HQ3kU18vF_7EfZNxdHvpWq0MvA/edit?usp=sharing)
+* [Full Lesson Plan](https://docs.google.com/document/d/1kywaiJM-qfeeI-dH1HQ3kU18vF_7EfZNxdHvpWq0MvA/edit?usp=sharing)
 * [Cheat Sheet](https://drive.google.com/file/d/0B9nBzASul8vuLWJxX2NfV1RHekU/view?usp=sharing)
 
 #Slides 
 * [Elements and Tags](https://docs.google.com/presentation/d/1X1SlkMylUlUWJLDo60SaQAsN10SalU-PfcHwXA_4R0g/edit#slide=id.p)
 * [Attributes](https://docs.google.com/presentation/d/1TO4-f97H5tQn0rr5HapA8YxQt2gh4zsntaBL0EPZt-Y/edit#slide=id.p)
-* [ CSS Inline Styles](https://docs.google.com/presentation/d/1I9wf4QpQl3chvBPTXbI4tILgVWww-Xx0fa2iXeVPJSE/edit#slide=id.p)
+* [CSS Inline Styles](https://docs.google.com/presentation/d/1I9wf4QpQl3chvBPTXbI4tILgVWww-Xx0fa2iXeVPJSE/edit#slide=id.p)
 
 Videos
 * [Add Images](https://drive.google.com/open?id=0B9nBzASul8vuTG92c1VZSGNJc0k)
@@ -23,11 +23,11 @@ Videos
 French 
 8-week program:
 * [Course Summary](https://docs.google.com/document/d/1VesGImjPPRm28QLv5EHPWwAKD2Y_NiUI9WCebEx6D7w/edit?usp=sharing)
-* [Full Curriculum](https://docs.google.com/document/d/1x2M1nIWHJtxV1I0IZbHTQctQIBywATE18DKw3M8Tna0/edit?usp=sharing)
+* [Full Lesson Plan](https://docs.google.com/document/d/1x2M1nIWHJtxV1I0IZbHTQctQIBywATE18DKw3M8Tna0/edit?usp=sharing)
 * [Cheat Sheet](https://docs.google.com/document/d/1devWAROUjNiOFOywYoPmspSeR1eqrnOMZ-ygr1YU5kE/edit?usp=sharing)
 
 #HTML/CSS - English
-* [Full Curriculum](https://docs.google.com/document/d/1XKHQSqD332NnFxt4FHJ0S2ttICP0FluY44XNpyoljS4/edit?usp=sharing)
+* [Full Lesson Plan](https://docs.google.com/document/d/1XKHQSqD332NnFxt4FHJ0S2ttICP0FluY44XNpyoljS4/edit?usp=sharing)
 * [Lesson 1](https://docs.google.com/document/d/1LWrB_JMQb7mAWzIp78WQNUvkqfYw5gNOZy42UQxz06s/edit?usp=sharing)
 * [Lesson 2](https://docs.google.com/document/d/1crsQ4Inm1krHBEGQ4ZEwa-PJtoQXE8wWzWSu1ojDI-o/edit?usp=sharing)
 * [Lesson 2 - Extra](https://docs.google.com/document/d/1Z3M6x-6TF0B3ejclTh7gwGrFda5uFHKhY6Xwk9h_vm4/edit?usp=sharing)
@@ -42,7 +42,7 @@ French
 English
 8-Week Program:
 * [Introduction to Code](https://docs.google.com/presentation/d/1dmiougHX6_jE9LaL5kM3OsoitXfU2Y931lhFL1z4ErM/edit?usp=sharing)
-* [Lesson Plan](https://docs.google.com/document/d/1_13IpWWx9pa86W-dZrADao6USzGrscl-aehGdGk1nWY/edit?usp=sharing)
+* [Full Lesson Plan](https://docs.google.com/document/d/1_13IpWWx9pa86W-dZrADao6USzGrscl-aehGdGk1nWY/edit?usp=sharing)
 * [Scratch Projects](https://scratch.mit.edu/studios/2021069/)
 
 Videos
@@ -71,9 +71,11 @@ Videos
 * [Leçon 8](https://drive.google.com/open?id=0B9nBzASul8vubnlFbVhESzMxSzg)
 
 #Scratch Jr
-English
+English:
+8-week program 
 * [Introduction to Code](https://docs.google.com/presentation/d/1dmiougHX6_jE9LaL5kM3OsoitXfU2Y931lhFL1z4ErM/edit?usp=sharing)
-* [8-week Course](https://docs.google.com/document/d/1JW_OMECRivv-buRKWcunFdyjwwsHMa361g3JPfNFwrc/edit?usp=sharing)
+* [Full Lesson Plan](https://docs.google.com/document/d/1JW_OMECRivv-buRKWcunFdyjwwsHMa361g3JPfNFwrc/edit?usp=sharing)
 
 #Pyonkee (for tablets - Scratch replacement)
-* [8-week Course](https://docs.google.com/document/d/11z9-8osO4vJXFQnuyW7eVZs8HW5iMXAFLwTr3Wfgwz4/edit?usp=sharing)
+8-week program
+* [Full Lesson Plan](https://docs.google.com/document/d/11z9-8osO4vJXFQnuyW7eVZs8HW5iMXAFLwTr3Wfgwz4/edit?usp=sharing)
