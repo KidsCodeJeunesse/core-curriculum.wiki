@@ -11,7 +11,7 @@ SCRATCH
 * [Lesson plan - English](https://docs.google.com/document/d/1M4eFygLVZcoIIPP_jtNxHdaElqrf41DwCoT0ioqcW1c/edit?usp=sharing)
 
 SCRATCH JR
-*[Lesson plan - English](https://docs.google.com/document/d/1VmFgNqifrVcwFM1xQBiw0Bryl4FBe6nQYCp998YdxUw/edit?usp=sharing)
+* [Lesson plan - English](https://docs.google.com/document/d/1VmFgNqifrVcwFM1xQBiw0Bryl4FBe6nQYCp998YdxUw/edit?usp=sharing)
 
 3-part Workshops
 Scratch & Games 
