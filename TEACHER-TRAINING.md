@@ -1,5 +1,9 @@
 #Teacher Training modules
 
+Teacher Handouts:
+* [Diagram - English](https://drive.google.com/file/d/0By1g_iozKciJSUpiYkxEQWFhUkk/view?usp=sharing)
+* [Diagram - French](https://drive.google.com/file/d/0By1g_iozKciJTHN2Tl9BUTVFbkk/view?usp=sharing)
+
 Computational Thinking:
 * [Presentation - English](https://docs.google.com/presentation/d/1yE3fVUgZy_wpN7RgNGx_UJvap9aMweqrz6J4MmoFPYc/edit?usp=sharing)
 * [Presentation - French](https://docs.google.com/presentation/d/1ZM0deux7s8Yxp-pxN_h-OiTkLhTIl8gUbDJqPqEt6EA/edit?usp=sharing)
