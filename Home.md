@@ -8,7 +8,5 @@ Pages can be as simple as a collection of links, or they can be an extensive lis
 #Help!
 Not sure what you're doing with this github.com wiki page? Have a look at [this video](https://youtu.be/MxkmVmgKxao).
 
-
-
 #Why Github?
 KCJ needed a wiki. There are many solutions out there, but some of us were already familiar with github. Also, github is the largest community of coders in the world, so it seems appropriate to our mission.
