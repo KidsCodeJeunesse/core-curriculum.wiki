@@ -1,6 +1,6 @@
 CODE CREATE PLAY 
 
-#INTRODUCTION WORKSHOPS
+**INTRODUCTION WORKSHOPS**
 2hrs
 
 HTML
@@ -16,14 +16,14 @@ SCRATCH JR
 * [Introduction Slides](https://docs.google.com/presentation/d/1HrXZZ-3NGFVjX3bjsubrsRLcSWJS6I1qKM-yVoTQEH8/edit?usp=sharing)
 * [Lesson plan - English](https://docs.google.com/document/d/1VmFgNqifrVcwFM1xQBiw0Bryl4FBe6nQYCp998YdxUw/edit?usp=sharing)
 
-3-PART WORKSHOPS
+**3-PART WORKSHOPS**
 
 Scratch & Games - Bilingual
 * [Intro Slides](https://docs.google.com/presentation/d/1QwWfwQQgzHZxBzHVqPEMhShKkBT4l-VvuAIxodrlw7E/edit?usp=sharing)
 * [Games I](https://docs.google.com/presentation/d/1yeATQbGI97kqE4pNubMF0T0IwNreCXGYtcr1mig9tzs/edit?usp=sharing)
 * [Games II](https://docs.google.com/presentation/d/1zT2rXOObNv4Kn_NksokEYG03AA-G4MKkanYyLVqrooc/edit?usp=sharing)
 
-PROJECT-SPECIFIC WORKSHOPS
+**PROJECT-SPECIFIC WORKSHOPS**
 
 2hrs
 Scratch JR
