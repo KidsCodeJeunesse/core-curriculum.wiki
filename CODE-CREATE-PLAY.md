@@ -16,8 +16,7 @@ SCRATCH JR
 * [Introduction Slides](https://docs.google.com/presentation/d/1HrXZZ-3NGFVjX3bjsubrsRLcSWJS6I1qKM-yVoTQEH8/edit?usp=sharing)
 * [Lesson plan - English](https://docs.google.com/document/d/1VmFgNqifrVcwFM1xQBiw0Bryl4FBe6nQYCp998YdxUw/edit?usp=sharing)
 
-3-PART Workshops
-
+3-PART WORKSHOPS
 
 Scratch & Games - Bilingual
 * [Intro Slides](https://docs.google.com/presentation/d/1QwWfwQQgzHZxBzHVqPEMhShKkBT4l-VvuAIxodrlw7E/edit?usp=sharing)
