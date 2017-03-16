@@ -9,10 +9,9 @@ You are not required to send us your S.I.N if you invoice KCJ less than $500 thr
 #POLICE CHECK
 
 A police check is required by Kids Code Jeunesse when you become an instructor. We will cover the costs (details in the Instructor's Agreement). If you already have a police check, please scan it and email it to instructors@kidscodejeunesse.org
-* [POLICE CHECK](sterlingbackcheck.ca/kids-code-jeunesse)
+* [POLICE CHECK](http://www.sterlingtalentsolutions.ca/landing-pages/k/kids-code-jeunesse/)
 
 #INVOICING
 
 You can use any form of invoicing you prefer. We recommend using Wave Apps. It's free and easy to use. 
 * [INVOICING](https://www.waveapps.com)
-
