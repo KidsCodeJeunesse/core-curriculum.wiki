@@ -18,6 +18,7 @@ SCRATCH JR
 
 **3-PART WORKSHOPS**
 
+2-hr workshops
 Scratch & Games - Bilingual
 * [Intro Slides](https://docs.google.com/presentation/d/1QwWfwQQgzHZxBzHVqPEMhShKkBT4l-VvuAIxodrlw7E/edit?usp=sharing)
 * [Games I](https://docs.google.com/presentation/d/1yeATQbGI97kqE4pNubMF0T0IwNreCXGYtcr1mig9tzs/edit?usp=sharing)
@@ -25,7 +26,7 @@ Scratch & Games - Bilingual
 
 **PROJECT-SPECIFIC WORKSHOPS**
 
-2hrs
+2-hr projects
 Scratch JR
 * [Coding with Teddy](https://docs.google.com/document/d/1bnY70U1kWsOIbgI6DMoLpPeyDt3MW_rXaBoUzEs2Dk4/edit?usp=sharing)
 * [Cooking with Scratch JR](https://docs.google.com/document/d/1H1icGFS6DSrfEORFUA4podTVzokJEr5OYkUV-dqBZ1g/edit?usp=sharing)
