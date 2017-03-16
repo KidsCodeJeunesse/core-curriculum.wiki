@@ -4,12 +4,12 @@ CODE CREATE PLAY
 2hrs
 
 HTML
-* [Slides - English](https://docs.google.com/presentation/d/1z7i5GMyuo8glnPFA6EfLYSa_X34lLYFk2oxoqBaMEyA/edit?usp=sharing)
+* [Introduction Slides - English](https://docs.google.com/presentation/d/1z7i5GMyuo8glnPFA6EfLYSa_X34lLYFk2oxoqBaMEyA/edit?usp=sharing)
 * [Lesson plan - English](https://docs.google.com/document/d/1eHLb84qBvHG9XucIcXXrhpUVI1Tdi-fKnGXa7XF1x4k/edit?usp=sharing)
 * [Volunteer training - English](https://docs.google.com/document/d/15-kVYPEnTVz4QSo8QeV7FtnGoKx8Vv6KfNslIvolZ3w/edit?usp=sharing)
 
 SCRATCH
-* [Slides - English](https://docs.google.com/presentation/d/1ed_SjEFYm5SkQuHOuHmGMIXxC5c6COPToMcM44edotw/edit?usp=sharing)
+* [Introduction Slides - English](https://docs.google.com/presentation/d/1ed_SjEFYm5SkQuHOuHmGMIXxC5c6COPToMcM44edotw/edit?usp=sharing)
 * [Lesson plan - English](https://docs.google.com/document/d/1M4eFygLVZcoIIPP_jtNxHdaElqrf41DwCoT0ioqcW1c/edit?usp=sharing)
 
 SCRATCH JR
