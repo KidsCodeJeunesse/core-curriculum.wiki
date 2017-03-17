@@ -22,7 +22,7 @@ Videos
 
 French 
 8-week program:
-* [Course Summary](https://docs.google.com/document/d/1VesGImjPPRm28QLv5EHPWwAKD2Y_NiUI9WCebEx6D7w/edit?usp=sharing)
+* [Course Summary](https://docs.google.com/document/d/1KkUcxJHTTHdI82G2439AHMaakDdXoaM-xgJCCQ-Rw1o/edit?usp=sharing)
 * [Full Lesson Plan](https://docs.google.com/document/d/1x2M1nIWHJtxV1I0IZbHTQctQIBywATE18DKw3M8Tna0/edit?usp=sharing)
 * [Cheat Sheet](https://docs.google.com/document/d/1devWAROUjNiOFOywYoPmspSeR1eqrnOMZ-ygr1YU5kE/edit?usp=sharing)
 
