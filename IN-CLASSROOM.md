@@ -4,7 +4,7 @@ In-classroom lesson plans
 
 English
 8-Week Program:
-* [Course Summary](https://drive.google.com/file/d/0B72xtTuHeLQBTk9nQ2pmbUtTN0k/view?usp=sharing)
+* [Course Summary](https://docs.google.com/document/d/1WO7AS4jNTBjBW4_jPjFWwtqXY5EX1AdIYdYJiKZm7p0/edit?usp=sharing)
 * [Full Lesson Plan](https://docs.google.com/document/d/1kywaiJM-qfeeI-dH1HQ3kU18vF_7EfZNxdHvpWq0MvA/edit?usp=sharing)
 * [Cheat Sheet](https://drive.google.com/file/d/0B9nBzASul8vuLWJxX2NfV1RHekU/view?usp=sharing)
 
@@ -41,6 +41,7 @@ French
 
 English
 8-Week Program:
+* [Course Summary](https://docs.google.com/document/d/1vYa3IYlYUw3ExzbVz0xTvWwentQYQAwcValglTRFilk/edit?usp=sharing)
 * [Introduction to Code](https://docs.google.com/presentation/d/1dmiougHX6_jE9LaL5kM3OsoitXfU2Y931lhFL1z4ErM/edit?usp=sharing)
 * [Full Lesson Plan](https://docs.google.com/document/d/1_13IpWWx9pa86W-dZrADao6USzGrscl-aehGdGk1nWY/edit?usp=sharing)
 * [Scratch Projects](https://scratch.mit.edu/studios/2021069/)
@@ -57,8 +58,9 @@ Videos
  
 French:
 8-Week program:
+*[Course Summary](https://docs.google.com/document/d/1yx4rgrwZr5cfM08RO555mlyxB_Vxw1eEImgwUILxwYc/edit?usp=sharing)
 * [Introduction a la Programation](https://docs.google.com/presentation/d/1q_Qai1NOY2buHeBNEE6XKdlpzUrgF4QYZxhVT8bvQPM/edit?usp=sharing)
-* [Lesson Summary](https://drive.google.com/file/d/0B72xtTuHeLQBel9MRzhHdml5RFU/view?usp=sharing)
+* [Lesson Summary](https://docs.google.com/document/d/1yx4rgrwZr5cfM08RO555mlyxB_Vxw1eEImgwUILxwYc/edit?usp=sharing)
 
 Videos
 * [Leçon 1](https://drive.google.com/open?id=0B9nBzASul8vuRllkd19YU2tUeDA)
